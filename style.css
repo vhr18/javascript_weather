@@ -1,0 +1,49 @@
+@charset "UTF-8";
+
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background-color: #e0f7fa;
+  padding:120px;
+   font-family: 'M PLUS Rounded 1c', sans-serif;
+}
+
+.container {
+  background: rgb(255, 255, 255);
+  max-width: 300px;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+   font-family: 'M PLUS Rounded 1c', sans-serif;
+}
+
+#weather-icon {
+  font-size: 5rem;
+  margin: 10px 0;
+   font-family: 'M PLUS Rounded 1c', sans-serif;
+}
+
+#temperature {
+  font-size: 2em;
+  font-weight: bold;
+  color: #ff9100;
+  margin: 10px 0;
+   font-family: 'M PLUS Rounded 1c', sans-serif;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 1em;
+  cursor: pointer;
+  background-color: #5aa2ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+   font-family: 'M PLUS Rounded 1c', sans-serif;
+}
+
+button:hover {
+  background-color: #45bff3;
+  font-family: 'M PLUS Rounded 1c', sans-serif;
+}
